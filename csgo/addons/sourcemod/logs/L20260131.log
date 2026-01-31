@@ -1,0 +1,27 @@
+L 01/31/2026 - 14:19:10: SourceMod log file session started (file "E:\csgoserver\csgo\addons\sourcemod\logs\L20260131.log") (Version "1.12.0.7221")
+L 01/31/2026 - 14:19:10: [GEOIP] GeoIP2 database loaded: GeoLite2-City (2019-12-17 20:01:26 UTC) (E:\csgoserver\csgo\addons\sourcemod\configs\geoip\GeoLite2-City.mmdb)
+L 01/31/2026 - 14:19:10: [GEOIP] GeoIP2 supported languages: de en es fr ja pt-BR ru zh-CN
+L 01/31/2026 - 14:19:10: [GEOIP] Your database is older than 90 days. You should consider downloading a newer version from e.g. https://dev.maxmind.com/geoip/geolite2-free-geolocation-data
+L 01/31/2026 - 14:19:33: [rockthevote.smx] [RTV] Map Cycle Path: mapcycle.txt
+L 01/31/2026 - 14:28:16: SourceMod log file session started (file "E:\csgoserver\csgo\addons\sourcemod\logs\L20260131.log") (Version "1.12.0.7221")
+L 01/31/2026 - 14:28:16: [GEOIP] GeoIP2 database loaded: GeoLite2-City (2019-12-17 20:01:26 UTC) (E:\csgoserver\csgo\addons\sourcemod\configs\geoip\GeoLite2-City.mmdb)
+L 01/31/2026 - 14:28:16: [GEOIP] GeoIP2 supported languages: de en es fr ja pt-BR ru zh-CN
+L 01/31/2026 - 14:28:16: [GEOIP] Your database is older than 90 days. You should consider downloading a newer version from e.g. https://dev.maxmind.com/geoip/geolite2-free-geolocation-data
+L 01/31/2026 - 14:29:08: SourceMod log file session started (file "E:\csgoserver\csgo\addons\sourcemod\logs\L20260131.log") (Version "1.12.0.7221")
+L 01/31/2026 - 14:29:08: [GEOIP] GeoIP2 database loaded: GeoLite2-City (2019-12-17 20:01:26 UTC) (E:\csgoserver\csgo\addons\sourcemod\configs\geoip\GeoLite2-City.mmdb)
+L 01/31/2026 - 14:29:11: [GEOIP] GeoIP2 supported languages: de en es fr ja pt-BR ru zh-CN
+L 01/31/2026 - 14:29:11: [GEOIP] Your database is older than 90 days. You should consider downloading a newer version from e.g. https://dev.maxmind.com/geoip/geolite2-free-geolocation-data
+L 01/31/2026 - 14:29:23: [rockthevote.smx] [RTV] Map Cycle Path: mapcycle.txt
+L 01/31/2026 - 14:38:43: SourceMod log file session started (file "E:\csgoserver\csgo\addons\sourcemod\logs\L20260131.log") (Version "1.12.0.7221")
+L 01/31/2026 - 14:38:43: [GEOIP] GeoIP2 database loaded: GeoLite2-City (2019-12-17 20:01:26 UTC) (E:\csgoserver\csgo\addons\sourcemod\configs\geoip\GeoLite2-City.mmdb)
+L 01/31/2026 - 14:38:43: [GEOIP] GeoIP2 supported languages: de en es fr ja pt-BR ru zh-CN
+L 01/31/2026 - 14:38:43: [GEOIP] Your database is older than 90 days. You should consider downloading a newer version from e.g. https://dev.maxmind.com/geoip/geolite2-free-geolocation-data
+L 01/31/2026 - 14:38:53: [rockthevote.smx] [RTV] Map Cycle Path: mapcycle.txt
+L 01/31/2026 - 14:43:21: SourceMod log file session started (file "E:\csgoserver\csgo\addons\sourcemod\logs\L20260131.log") (Version "1.12.0.7221")
+L 01/31/2026 - 14:43:21: [GEOIP] GeoIP2 database loaded: GeoLite2-City (2019-12-17 20:01:26 UTC) (E:\csgoserver\csgo\addons\sourcemod\configs\geoip\GeoLite2-City.mmdb)
+L 01/31/2026 - 14:43:21: [GEOIP] GeoIP2 supported languages: de en es fr ja pt-BR ru zh-CN
+L 01/31/2026 - 14:43:21: [GEOIP] Your database is older than 90 days. You should consider downloading a newer version from e.g. https://dev.maxmind.com/geoip/geolite2-free-geolocation-data
+L 01/31/2026 - 14:43:31: [rockthevote.smx] [RTV] Map Cycle Path: mapcycle.txt
+L 01/31/2026 - 14:46:10: [basecommands.smx] "Millie<2><STEAM_1:1:413795351><>" refreshed the admin cache.
+L 01/31/2026 - 14:46:15: [basecommands.smx] "Millie<2><STEAM_1:1:413795351><>" executed config (file "server.cfg")
+L 01/31/2026 - 14:46:47: [funcommands.smx] "Millie<2><STEAM_1:1:413795351><>" toggled noclip on "Millie<2><STEAM_1:1:413795351><>"

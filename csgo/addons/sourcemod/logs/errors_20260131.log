@@ -1,0 +1,114 @@
+L 01/31/2026 - 14:19:17: SourceMod error session started
+L 01/31/2026 - 14:19:17: Info (map "de_dust2") (file "E:\csgoserver\csgo\addons\sourcemod\logs\errors_20260131.log")
+L 01/31/2026 - 14:19:17: [SM] Unable to load plugin "hextags.smx": Could not find required plugin "chat-processor"
+L 01/31/2026 - 14:24:27: [SM] Exception reported: Invalid timer handle c700088 (error 1)
+L 01/31/2026 - 14:24:30: [SM] Blaming: PlayerSkin.smx
+L 01/31/2026 - 14:24:30: [SM] Call stack trace:
+L 01/31/2026 - 14:24:31: [SM]   [0] KillTimer
+L 01/31/2026 - 14:24:32: [SM]   [1] Line 89, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::RoundStart
+L 01/31/2026 - 14:26:22: [SM] Exception reported: Invalid timer handle c700088 (error 1)
+L 01/31/2026 - 14:26:22: [SM] Blaming: PlayerSkin.smx
+L 01/31/2026 - 14:26:22: [SM] Call stack trace:
+L 01/31/2026 - 14:26:22: [SM]   [0] KillTimer
+L 01/31/2026 - 14:26:22: [SM]   [1] Line 89, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::RoundStart
+L 01/31/2026 - 14:28:16: SourceMod error session started
+L 01/31/2026 - 14:28:16: Info (map "de_dust2") (file "E:\csgoserver\csgo\addons\sourcemod\logs\errors_20260131.log")
+L 01/31/2026 - 14:28:16: [SM] Unable to load plugin "hextags.smx": Could not find required plugin "chat-processor"
+L 01/31/2026 - 14:29:11: SourceMod error session started
+L 01/31/2026 - 14:29:11: Info (map "de_dust2") (file "E:\csgoserver\csgo\addons\sourcemod\logs\errors_20260131.log")
+L 01/31/2026 - 14:29:11: [SM] Unable to load plugin "hextags.smx": Could not find required plugin "chat-processor"
+L 01/31/2026 - 14:32:14: [SM] Exception reported: Current result set has no fetched rows
+L 01/31/2026 - 14:32:16: [SM] Blaming: PlayerSkin.smx
+L 01/31/2026 - 14:32:16: [SM] Call stack trace:
+L 01/31/2026 - 14:32:16: [SM]   [0] SQL_FetchString
+L 01/31/2026 - 14:32:16: [SM]   [1] Line 1331, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::IsUserWithSkins
+L 01/31/2026 - 14:32:16: [SM]   [2] Line 132, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::PlayerSpawn
+L 01/31/2026 - 14:33:16: [SM] Exception reported: Current result set has no fetched rows
+L 01/31/2026 - 14:33:16: [SM] Blaming: PlayerSkin.smx
+L 01/31/2026 - 14:33:16: [SM] Call stack trace:
+L 01/31/2026 - 14:33:16: [SM]   [0] SQL_FetchString
+L 01/31/2026 - 14:33:16: [SM]   [1] Line 1331, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::IsUserWithSkins
+L 01/31/2026 - 14:33:16: [SM]   [2] Line 132, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::PlayerSpawn
+L 01/31/2026 - 14:35:50: [SM] Exception reported: Current result set has no fetched rows
+L 01/31/2026 - 14:35:50: [SM] Blaming: PlayerSkin.smx
+L 01/31/2026 - 14:35:50: [SM] Call stack trace:
+L 01/31/2026 - 14:35:50: [SM]   [0] SQL_FetchString
+L 01/31/2026 - 14:35:50: [SM]   [1] Line 1331, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::IsUserWithSkins
+L 01/31/2026 - 14:35:50: [SM]   [2] Line 132, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::PlayerSpawn
+L 01/31/2026 - 14:38:44: SourceMod error session started
+L 01/31/2026 - 14:38:44: Info (map "de_dust2") (file "E:\csgoserver\csgo\addons\sourcemod\logs\errors_20260131.log")
+L 01/31/2026 - 14:38:44: [SM] Unable to load plugin "hextags.smx": Could not find required plugin "chat-processor"
+L 01/31/2026 - 14:39:46: [SM] Exception reported: Current result set has no fetched rows
+L 01/31/2026 - 14:39:46: [SM] Blaming: PlayerSkin.smx
+L 01/31/2026 - 14:39:46: [SM] Call stack trace:
+L 01/31/2026 - 14:39:46: [SM]   [0] SQL_FetchString
+L 01/31/2026 - 14:39:46: [SM]   [1] Line 1331, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::IsUserWithSkins
+L 01/31/2026 - 14:39:46: [SM]   [2] Line 132, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::PlayerSpawn
+L 01/31/2026 - 14:39:46: [SM] Exception reported: Current result set has no fetched rows
+L 01/31/2026 - 14:39:46: [SM] Blaming: PlayerSkin.smx
+L 01/31/2026 - 14:39:46: [SM] Call stack trace:
+L 01/31/2026 - 14:39:46: [SM]   [0] SQL_FetchString
+L 01/31/2026 - 14:39:46: [SM]   [1] Line 1331, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::IsUserWithSkins
+L 01/31/2026 - 14:39:46: [SM]   [2] Line 132, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::PlayerSpawn
+L 01/31/2026 - 14:40:44: [SM] Exception reported: Current result set has no fetched rows
+L 01/31/2026 - 14:40:44: [SM] Blaming: PlayerSkin.smx
+L 01/31/2026 - 14:40:44: [SM] Call stack trace:
+L 01/31/2026 - 14:40:44: [SM]   [0] SQL_FetchString
+L 01/31/2026 - 14:40:44: [SM]   [1] Line 1331, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::IsUserWithSkins
+L 01/31/2026 - 14:40:44: [SM]   [2] Line 132, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::PlayerSpawn
+L 01/31/2026 - 14:40:49: [SM] Exception reported: Current result set has no fetched rows
+L 01/31/2026 - 14:40:49: [SM] Blaming: PlayerSkin.smx
+L 01/31/2026 - 14:40:49: [SM] Call stack trace:
+L 01/31/2026 - 14:40:49: [SM]   [0] SQL_FetchString
+L 01/31/2026 - 14:40:49: [SM]   [1] Line 1331, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::IsUserWithSkins
+L 01/31/2026 - 14:40:49: [SM]   [2] Line 132, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::PlayerSpawn
+L 01/31/2026 - 14:42:38: [SM] Exception reported: Current result set has no fetched rows
+L 01/31/2026 - 14:42:38: [SM] Blaming: PlayerSkin.smx
+L 01/31/2026 - 14:42:38: [SM] Call stack trace:
+L 01/31/2026 - 14:42:38: [SM]   [0] SQL_FetchString
+L 01/31/2026 - 14:42:38: [SM]   [1] Line 1331, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::IsUserWithSkins
+L 01/31/2026 - 14:42:38: [SM]   [2] Line 132, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::PlayerSpawn
+L 01/31/2026 - 14:43:21: SourceMod error session started
+L 01/31/2026 - 14:43:21: Info (map "de_dust2") (file "E:\csgoserver\csgo\addons\sourcemod\logs\errors_20260131.log")
+L 01/31/2026 - 14:43:21: [SM] Unable to load plugin "hextags.smx": Could not find required plugin "chat-processor"
+L 01/31/2026 - 14:44:42: [SM] Exception reported: Current result set has no fetched rows
+L 01/31/2026 - 14:44:42: [SM] Blaming: PlayerSkin.smx
+L 01/31/2026 - 14:44:42: [SM] Call stack trace:
+L 01/31/2026 - 14:44:42: [SM]   [0] SQL_FetchString
+L 01/31/2026 - 14:44:42: [SM]   [1] Line 1331, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::IsUserWithSkins
+L 01/31/2026 - 14:44:42: [SM]   [2] Line 132, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::PlayerSpawn
+L 01/31/2026 - 14:44:43: [SM] Exception reported: Current result set has no fetched rows
+L 01/31/2026 - 14:44:43: [SM] Blaming: PlayerSkin.smx
+L 01/31/2026 - 14:44:43: [SM] Call stack trace:
+L 01/31/2026 - 14:44:43: [SM]   [0] SQL_FetchString
+L 01/31/2026 - 14:44:43: [SM]   [1] Line 1331, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::IsUserWithSkins
+L 01/31/2026 - 14:44:43: [SM]   [2] Line 132, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::PlayerSpawn
+L 01/31/2026 - 14:45:14: [SM] Exception reported: Handle ce00085 is invalid (error 3)
+L 01/31/2026 - 14:45:14: [SM] Blaming: PlayerSkin.smx
+L 01/31/2026 - 14:45:14: [SM] Call stack trace:
+L 01/31/2026 - 14:45:14: [SM]   [0] CloseHandle
+L 01/31/2026 - 14:45:14: [SM]   [1] Line 701, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::SkinMenu
+L 01/31/2026 - 14:45:32: [SM] Exception reported: Current result set has no fetched rows
+L 01/31/2026 - 14:45:32: [SM] Blaming: PlayerSkin.smx
+L 01/31/2026 - 14:45:32: [SM] Call stack trace:
+L 01/31/2026 - 14:45:32: [SM]   [0] SQL_FetchString
+L 01/31/2026 - 14:45:32: [SM]   [1] Line 1331, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::IsUserWithSkins
+L 01/31/2026 - 14:45:32: [SM]   [2] Line 132, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::PlayerSpawn
+L 01/31/2026 - 14:45:41: [SM] Exception reported: Current result set has no fetched rows
+L 01/31/2026 - 14:45:41: [SM] Blaming: PlayerSkin.smx
+L 01/31/2026 - 14:45:41: [SM] Call stack trace:
+L 01/31/2026 - 14:45:41: [SM]   [0] SQL_FetchString
+L 01/31/2026 - 14:45:41: [SM]   [1] Line 1331, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::IsUserWithSkins
+L 01/31/2026 - 14:45:41: [SM]   [2] Line 132, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::PlayerSpawn
+L 01/31/2026 - 14:45:47: [SM] Exception reported: Current result set has no fetched rows
+L 01/31/2026 - 14:45:47: [SM] Blaming: PlayerSkin.smx
+L 01/31/2026 - 14:45:47: [SM] Call stack trace:
+L 01/31/2026 - 14:45:47: [SM]   [0] SQL_FetchString
+L 01/31/2026 - 14:45:47: [SM]   [1] Line 1331, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::IsUserWithSkins
+L 01/31/2026 - 14:45:47: [SM]   [2] Line 132, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::PlayerSpawn
+L 01/31/2026 - 14:48:17: [SM] Exception reported: Current result set has no fetched rows
+L 01/31/2026 - 14:48:17: [SM] Blaming: PlayerSkin.smx
+L 01/31/2026 - 14:48:17: [SM] Call stack trace:
+L 01/31/2026 - 14:48:17: [SM]   [0] SQL_FetchString
+L 01/31/2026 - 14:48:17: [SM]   [1] Line 1331, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::IsUserWithSkins
+L 01/31/2026 - 14:48:17: [SM]   [2] Line 132, E:\_MyFiles\Sourcemod\Files\Working On\Released\SkinShop\Version 5.0.1\addons\sourcemod\scripting\PlayerSkin.sp::PlayerSpawn
